@@ -4,7 +4,7 @@
     "slug": "lenz",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/images/icon.png",
+    "icon": "./assets/images/newicon.png",
     "scheme": "lenz",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
@@ -38,11 +38,19 @@
             "backgroundColor": "#000000"
           }
         }
-      ]
+      ],
+      "expo-font",
+      "expo-web-browser"
     ],
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "a7617351-f69c-4cbc-b3b2-024ada0d646c"
+      }
     }
   }
 }
